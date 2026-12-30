@@ -24,6 +24,6 @@
     "aetherfall-apple-sign-in": "file:plugins/aetherfall-apple-sign-in"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.6.0"
+    "@capacitor/cli": "8.7.2"
   }
 }
